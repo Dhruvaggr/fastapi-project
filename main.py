@@ -27,3 +27,13 @@ def get_users(user_id:str):
 
 #query parameters
 #/users?name=Dhruv
+#None --> Optional Parameter
+# =0 is defualt parameter
+@app.get("/query_check")
+def query_check(name:str = None, age:int = 0):
+    return {
+           "message":{
+            "name":name,
+            "age":age
+        }
+    }
