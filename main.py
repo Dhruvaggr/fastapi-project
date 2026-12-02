@@ -2,7 +2,7 @@ from fastapi import FastAPI
 app = FastAPI()
 
 # Home route
-@app.get("/")
+@app.get("/")   
 def home():
     return {"message":"Welcome to fastapi"}
 
