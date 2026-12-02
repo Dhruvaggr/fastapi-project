@@ -11,7 +11,7 @@ class User(BaseModel):
     name:str
     age:int
     address: Address
-
+   
 
 
 @app.post("/create-user")
